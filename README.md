@@ -117,4 +117,4 @@ Debugger variables (Live Expressions): `oled_i2c_ready` (0 = OLED answered), `ol
 * SSD1306 driver: originally by **Olivier Van den Eede (4ilo)**, refactored by **Aleksander Alekseev (afiskon)** –
   <https://github.com/afiskon/stm32-ssd1306> (see the upstream repository for its license).
 * STM32 HAL and CMSIS: © STMicroelectronics, see the license files in `Drivers/STM32WLxx_HAL_Driver` and `Drivers/CMSIS`.
-* Project code: **[add your license here, e.g. MIT]**.
+
